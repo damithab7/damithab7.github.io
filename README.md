@@ -1,5 +1,3 @@
-README
- · MD
 # Rotten's Room
  
 A 3D developer portfolio. Scroll to fly through my room.
